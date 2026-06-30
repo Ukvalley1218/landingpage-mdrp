@@ -826,7 +826,7 @@ export default function CheckoutPage() {
                           {item.name.replace(/\s\(.+\)/, "")}
                         </h3>
                         <p className="text-gray-500 text-sm mt-1">
-                          by Dr. Mamata Dhiraj Jain
+                          by Mamata Dhiraj Jain
                         </p>
 
                         <div className="flex gap-8 mt-6">
@@ -1158,7 +1158,7 @@ export default function CheckoutPage() {
                       {product.name}
                     </h3>
                     <p className="text-sm text-gray-500 mb-3">
-                      by Dr. Mamata Dhiraj Jain
+                      by Mamata Dhiraj Jain
                     </p>
 
                     {product.author && (
@@ -1289,7 +1289,7 @@ export default function CheckoutPage() {
                       {product.name}
                     </h4>
                     <p className="text-sm text-gray-500 mb-4">
-                      by Dr.Mamata Dhiraj Jain
+                      by Mamata Dhiraj Jain
                     </p>
 
                     {/* Hardcopy Option */}

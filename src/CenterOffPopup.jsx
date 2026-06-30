@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import ceo from  './assets/book5/book_img.png';
+import ceo from  './assets/heroimage.png';
 
 
 export default function CenterOffPopup() {
@@ -103,7 +103,7 @@ export default function CenterOffPopup() {
         </button>
 
         <h2 style={title}>Million Dollar Rental Profits Simplified</h2>
-        <p style={author}>By <strong>Dr. Mamata Jain</strong></p>
+        <p style={author}>By <strong>Mamata Jain</strong></p>
 
         <img src={ceo} alt="Simplified Book" className="" style={bookImage} />
 
