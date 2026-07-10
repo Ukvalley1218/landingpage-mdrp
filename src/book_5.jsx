@@ -278,7 +278,7 @@ const CTA_BUTN2 = () => {
         {
             number: '02',
             title: 'The BRRRR Method Step-by-Step',
-            description: 'Discover how to acquire rental properties with minimal upfront capital using the proven Buy, Rehab, Rent, Refinance, Repeat model. Dr. Mamata Jain breaks down each stage with clarity from identifying undervalued properties to refinancing for growth so you can build wealth faster and reinvest your profits strategically.'
+            description: 'Discover how to acquire rental properties with minimal upfront capital using the proven Buy, Rehab, Rent, Refinance, Repeat model.  Mamata Jain breaks down each stage with clarity from identifying undervalued properties to refinancing for growth so you can build wealth faster and reinvest your profits strategically.'
         },
         {
             number: '03',
@@ -372,7 +372,7 @@ const mdTestimonials = [
   {
     name: "Ramesh Patel",
     city: "Mumbai",
-    text: "I always thought real estate investing was too complicated for me, but Dr. Mamata Jain’s book made it simple. She explains everything in a clear, actionable way that anyone can follow. Thanks to her guidance, I’m now on track to build a $5 million portfolio. I feel more confident and excited about my investment journey.",
+    text: "I always thought real estate investing was too complicated for me, but  Mamata Jain’s book made it simple. She explains everything in a clear, actionable way that anyone can follow. Thanks to her guidance, I’m now on track to build a $5 million portfolio. I feel more confident and excited about my investment journey.",
   },
   {
     name: "Priya Sharma",
@@ -382,12 +382,12 @@ const mdTestimonials = [
   {
     name: "Arvind Kumar",
     city: "Bengaluru",
-    text: "I have been in real estate for years, but this book helped me see the bigger picture. Dr. Mamata Jain’s tax strategies, such as depreciation and structuring ownership through LLCs, have been invaluable. I have already applied some of these tactics and have seen a significant improvement in my portfolio’s performance. The capital management tips alone were worth the price of the book.",
+    text: "I have been in real estate for years, but this book helped me see the bigger picture.  Mamata Jain’s tax strategies, such as depreciation and structuring ownership through LLCs, have been invaluable. I have already applied some of these tactics and have seen a significant improvement in my portfolio’s performance. The capital management tips alone were worth the price of the book.",
   },
   {
     name: "Neha Desai",
     city: "Ahmedabad",
-    text: "Dr. Mamata Jain’s approach is practical and easy to follow. She presents real estate strategies in a way that’s not overwhelming but still very effective. I started implementing her advice immediately, and I have already seen positive results in my portfolio, including better cash flow. I highly recommend this book to anyone serious about real estate investing.",
+    text: " Mamata Jain’s approach is practical and easy to follow. She presents real estate strategies in a way that’s not overwhelming but still very effective. I started implementing her advice immediately, and I have already seen positive results in my portfolio, including better cash flow. I highly recommend this book to anyone serious about real estate investing.",
   },
   {
     name: "Sanjay Verma",
@@ -542,7 +542,7 @@ const mdTestimonials = [
             {/* Stats Bar */}
             {/* <section id='about-book' className="bg-[#7B4BB6] text-white py-5 shadow-2xl">
                 <div className="font-ibmplex text-[30px] font-bold text-center mb-4">
-                    Dr. Mamata Dhiraj Jain Worked With
+                     Mamata Dhiraj Jain Worked With
                 </div>
                 <div className="container mx-auto px-4">
                     <div className="grid grid-cols-4 md:grid-cols-7 sm:flex sm:justify-center gap-2 sm:gap-4 text-center">
@@ -583,7 +583,7 @@ const mdTestimonials = [
                             What is <span className='text-[#7B4BB6]'>Million-Dollar Rental Profits Simplified Book</span> All About?
                         </h2>
                         <p className="text-[18px] text-black max-w-4xl mx-auto text-justify lg:text-center">
-                            A step-by-step blueprint by Dr. Mamata Dhiraj Jain that simplifies the path to building a $10M+ real estate portfolio through proven rental models, smart financing, and tax-optimised wealth strategies.
+                            A step-by-step blueprint by  Mamata Dhiraj Jain that simplifies the path to building a $10M+ real estate portfolio through proven rental models, smart financing, and tax-optimised wealth strategies.
                         </p>
                     </div>
                     <div className="flex flex-col sm:flex-row justify-center items-center">
@@ -646,13 +646,13 @@ const mdTestimonials = [
                                 <h2 className="text-black font-ibmplex text-[35px] sm:text-[50px] text-center lg:text-left font-bold mb-6 leading-tight">Meet The <span className='text-[#7B4BB6]'>Visionary </span> Behind The Book
                                 </h2>
                             </div>
-                            <h3 className="text-[28px] font-bold text-[#7B4BB6]">Dr. Mamata Dhiraj Jain</h3>
+                            <h3 className="text-[28px] font-bold text-[#7B4BB6]"> Mamata Dhiraj Jain</h3>
                             <ul className='list-disc pl-6 space-y-2 text-[20px] text-black text-justify'>
                                 <li>She is a <strong>author, businesswoman, speaker and philanthropist, </strong>recognised for her pioneering work in Dubai’s real estate market. 
 </li>
                                 <li>As the managing director of <strong><span className="font-nunito font-bold">1XL</span></strong>, she leads sustainable, technology-driven projects. Her journey from humble beginnings to a prominent leader in the competitive Dubai market reflects her resilience, entrepreneurial spirit, and dedication to innovation.
 </li>
-                                <li>A TEDx Speaker, Dr. Mamata has been honoured with several prestigious awards, including the Iconic Power Couple of the UAE by India Today Group, the NewsX Shakti Award 2025, and the ET Indo Global Leader Award 2025.
+                                <li>A TEDx Speaker,  Mamata has been honoured with several prestigious awards, including the Iconic Power Couple of the UAE by India Today Group, the NewsX Shakti Award 2025, and the ET Indo Global Leader Award 2025.
 </li>
                             </ul>
                         </div>
@@ -673,7 +673,7 @@ const mdTestimonials = [
                     Beyond the Book: A Legacy of Impact
                 </center>
                 <center className="lg:text-[22px] text-[20px] text-white mt-5 text-justify">
-                    Dr. Mamata Dhiraj Jain has been recognised for her academic excellence
+                     Mamata Dhiraj Jain has been recognised for her academic excellence
                     and pioneering innovations in real estate. She earned her{" "}
                     <span className="text-[#F9C646] font-semibold">PhD in 2025 </span>
                     for groundbreaking research on FDI and Dubai’s Property Market
@@ -890,7 +890,7 @@ const mdTestimonials = [
                         Million-Dollar Rental Profits Simplified Book
                     </h2>
                     <p className="text-[18px] text-black max-w-2xl text-center mx-auto mb-20">
-                        Real stories from investors who turned Dr. Mamata Jain’s strategies into lasting wealth and financial freedom.
+                        Real stories from investors who turned  Mamata Jain’s strategies into lasting wealth and financial freedom.
                     </p>
                    {/* Desktop Layout */}
 <div className="hidden md:grid grid-cols-2 px-0 lg:px-12 gap-8">
@@ -1259,7 +1259,7 @@ const mdTestimonials = [
                             <div className='bg-[#F9C646] text-black p-2 flex justify-center items-center rounded-full'><CircleCheck className='w-6 h-6' /></div>
                             <div>
                                 <div className='font-ibmplex text-white text-[20px] font-bold'>Real-World Case Studies</div>
-                                <div className='text-[#FFFFFFCC] text-[20px]'>Gain inspiration and insights from real investors who turned small beginnings into $10M+ portfolios using Dr. Mamata Jain’s proven methods and strategies.</div>
+                                <div className='text-[#FFFFFFCC] text-[20px]'>Gain inspiration and insights from real investors who turned small beginnings into $10M+ portfolios using  Mamata Jain’s proven methods and strategies.</div>
                             </div>
                         </div>
                         <div className='bg-[#FFFFFF0F] border border-[#FFFFFF40] flex items-center gap-4 py-4 px-8 rounded-lg mb-6'>
@@ -1489,7 +1489,7 @@ const mdTestimonials = [
                                     <p className="text-[18px] text-[#000000BF] leading-relaxed mt-6">
                                         <p className='text-justify'>
 
-                                            By following Dr. Mamata Jain’s proven systems, investors are now creating income that works for them — not because of them.
+                                            By following  Mamata Jain’s proven systems, investors are now creating income that works for them — not because of them.
                                         </p>
                                     </p>
                                 </div>
@@ -1551,7 +1551,7 @@ const mdTestimonials = [
                                     <p className="text-[18px] text-[#000000BF] leading-relaxed mt-6 text-right">
                                         <p className='text-justify'>
 
-                                            Dr. Mamata Jain’s journey began like many others without family wealth or industry privilege. Through knowledge, persistence, and structured systems, she turned a single investment into a multi-million-dollar portfolio.
+                                             Mamata Jain’s journey began like many others without family wealth or industry privilege. Through knowledge, persistence, and structured systems, she turned a single investment into a multi-million-dollar portfolio.
                                         </p>
                                     </p>
                                 </div>
@@ -1665,7 +1665,7 @@ const mdTestimonials = [
                         <div>
                             {/* <h3 className="text-[20px] font-bold mb-2 text-[#F9C646]">About the Book</h3> */}
                             <p className="text-white text-[18px] leading-relaxed text-justify">
-                                A step-by-step guide by Dr. Mamata Dhiraj Jain to build, scale, and secure a $10M+ real estate portfolio with smart, simplified strategies.
+                                A step-by-step guide by  Mamata Dhiraj Jain to build, scale, and secure a $10M+ real estate portfolio with smart, simplified strategies.
                             </p>
                         </div>
 
@@ -1863,7 +1863,7 @@ const mdTestimonials = [
 
                     <p className="text-center text-white text-[14px]">
                        © {new Date().getFullYear()}
-                        <a href="https://drmamatajain.com/" target="blank" className="hover:text-yellow-400 cursor-pointer"> Dr. Mamata Dhiraj Jain. </a>
+                        <a href="https://drmamatajain.com/" target="blank" className="hover:text-yellow-400 cursor-pointer">  Mamata Dhiraj Jain. </a>
                         All Rights Reserved.
                     </p>
 
